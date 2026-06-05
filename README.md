@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Shaik Madeena 👋
 
-<!--
-**madeena1431/madeena1431** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Undergraduate at SASTRA University
 
-Here are some ideas to get you started:
+💻 Passionate about Data Structures & Algorithms, Machine Learning, and Full-Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Building AI-powered applications and MERN Stack projects
+
+---
+
+## 🛠️ Skills
+
+- Python
+- C++
+- JavaScript
+- HTML & CSS
+- MERN Stack (MongoDB, Express.js, React.js, Node.js)
+- MySQL
+- Machine Learning
+- Data Structures & Algorithms
+
+---
+
+## 🚀 Projects
+
+### 🤖 AI-Powered Voice-Controlled Humanoid Robot
+Built an intelligent robot using Python, Arduino, Whisper STT, Llama 3, and NLP for real-time voice interaction.
+
+### 📚 Library Management System
+Developed a full-stack MERN application with JWT authentication and role-based access control.
+
+### 🔒 IoT Intrusion Detection System
+Implemented an ML-based intrusion detection system using XGBoost for network attack detection.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Data Structures & Algorithms
+- Machine Learning
+- Full-Stack Development
+
+---
+
+## 📫 Connect With Me
+
+- Email: madeenashaik3105@gmail.com
+
+⭐ Always open to learning, collaboration, and exciting opportunities!
