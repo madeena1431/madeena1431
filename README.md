@@ -15,6 +15,8 @@
 - JavaScript
 - HTML & CSS
 - MERN Stack (MongoDB, Express.js, React.js, Node.js)
+- FastAPI
+- Django
 - MySQL
 - Machine Learning
 - Data Structures & Algorithms
@@ -25,6 +27,9 @@
 
 ### 🤖 AI-Powered Voice-Controlled Humanoid Robot
 Built an intelligent robot using Python, Arduino, Whisper STT, Llama 3, and NLP for real-time voice interaction.
+
+### 🩺 SwasthAI – AI-Powered Diabetes Risk Prediction Platform
+Developed a full-stack AI-powered healthcare platform for diabetes risk prediction using React.js, Node.js, Express.js, FastAPI, Python, Scikit-learn, SHAP, MongoDB, JWT
 
 ### 📚 Library Management System
 Developed a full-stack MERN application with JWT authentication and role-based access control.
